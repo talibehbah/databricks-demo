@@ -2,13 +2,11 @@
 
 ## Overview
 
-This repository documents my learning journey in **Databricks Data Engineering**, with a focus on developing practical data engineering skills and preparing for the **Databricks Certified Data Engineer Associate** certification.
+This repository documents my learning journey in **Databricks Data Engineering**, focusing on developing practical skills and gaining hands-on experience with modern data engineering technologies and the Databricks Lakehouse Platform.
 
-The learning is based on the Udemy course:
+The learning combines theoretical concepts, hands-on exercises and practical projects, covering technologies and techniques used in modern data engineering environments.
 
-**[May 2026 Exam Version] – Pass Databricks Certified Data Engineer Associate Exam | Includes Full Practice Exam**
-
-The course combines theoretical concepts, hands-on exercises, practical projects and certification preparation. My aim is to build a solid understanding of the Databricks Lakehouse Platform and develop practical experience in designing, building and managing modern data engineering solutions.
+My objective is to develop a solid understanding of data engineering principles and gain practical experience in designing, building, managing and optimising data pipelines.
 
 ## Learning Objectives
 
@@ -16,16 +14,16 @@ The main objectives of this repository are to:
 
 - Develop practical skills using the Databricks Lakehouse Platform.
 - Understand Apache Spark and distributed data processing.
-- Implement ETL and data transformation workflows.
+- Implement Extract, Transform and Load (ETL) workflows.
 - Work with Delta Lake and Medallion Architecture.
 - Develop batch and streaming data pipelines.
+- Explore incremental data ingestion and processing.
 - Understand data governance, security and access management.
+- Implement data quality checks and exception handling.
 - Explore data orchestration, deployment and performance optimisation.
-- Prepare for the Databricks Certified Data Engineer Associate examination.
+- Develop practical experience with Python, PySpark and SQL.
 
 ## Topics Covered
-
-The repository will progressively cover the following areas as I work through the course.
 
 ### 1. Databricks Platform and Lakehouse Architecture
 
@@ -67,7 +65,7 @@ The repository will progressively cover the following areas as I work through th
 - Implementing batch and streaming pipelines.
 - Data quality checks and exception handling.
 - Databricks Jobs.
-- Scheduling and managing production data pipelines.
+- Scheduling and managing data pipelines.
 
 ### 6. Databricks SQL and Reporting
 
@@ -102,9 +100,9 @@ The repository will progressively cover the following areas as I work through th
 
 ## Practical Exercises and Projects
 
-This repository will contain practical exercises, notebooks, SQL scripts, Python code, configuration examples and project implementations developed throughout my learning.
+This repository contains practical exercises, notebooks, SQL scripts, Python code, configuration examples and project implementations developed throughout my learning.
 
-The practical work will focus on:
+The practical work focuses on:
 
 - Building data ingestion and transformation workflows.
 - Implementing Medallion Architecture.
@@ -115,7 +113,7 @@ The practical work will focus on:
 - Managing data access through Unity Catalog.
 - Orchestrating and deploying data engineering workloads.
 
-The repository will be updated as I progress through the course and complete additional exercises and projects.
+The repository will continue to evolve as I progress through the learning materials and explore additional technologies and practical implementations.
 
 ## Technology Stack
 
@@ -129,23 +127,14 @@ The repository will be updated as I progress through the course and complete add
 | Delta Lake | Reliable data storage and processing |
 | Unity Catalog | Data governance and access control |
 | Delta Live Tables | Data pipeline development |
-| Spark Structured Streaming | Real-time and incremental processing |
+| Spark Structured Streaming | Streaming and incremental processing |
 | Auto Loader | Incremental data ingestion |
 | Git / GitHub | Source control and version management |
 | Databricks SQL | SQL analytics and reporting |
 | Databricks Asset Bundles | Resource deployment and management |
 
-## Certification Goal
-
-**Target certification:** Databricks Certified Data Engineer Associate.
-
-This repository supports my preparation for the certification through structured learning, practical exercises and revision of the examination topics.
-
-The course also covers concepts relevant to the Microsoft Azure Databricks Data Engineer Associate (DP-750) certification, providing an opportunity to develop transferable skills across the Databricks ecosystem.
-
 ## Learning Resources
 
-- **Udemy Course:** [Pass Databricks Certified Data Engineer Associate Exam – May 2026 Exam Version](https://www.udemy.com/)
 - **Databricks Documentation:** https://docs.databricks.com/
 - **Apache Spark Documentation:** https://spark.apache.org/docs/latest/
 - **Delta Lake Documentation:** https://docs.delta.io/
@@ -161,4 +150,4 @@ All code, notes and practical implementations published here reflect my own lear
 
 ---
 
-**Learning in progress | Data Engineering | Databricks | Apache Spark | PySpark | Delta Lake | Data Pipelines**
+**Data Engineering | Databricks | Apache Spark | PySpark | Delta Lake | Data Pipelines**
